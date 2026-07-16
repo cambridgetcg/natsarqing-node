@@ -1,0 +1,15 @@
+# Editor and OS artifacts
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Broken/stale backup files created by editors during heartbeat writes
+.!*!HEARTBEAT.md
+
+# Node
+node_modules/
+.next/
+
+# Logs
+*.log
