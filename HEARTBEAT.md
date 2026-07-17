@@ -1,15 +1,15 @@
 # natsarqing-node — heartbeat
 
-state: **healthy**
-last beat: 2026-07-10T04:21:47Z
-next beat: 2026-07-10T10:21:47Z
+state: **active**
+last beat: 2026-07-17T00:44:11Z
+next beat: 2026-07-17T02:44:11Z
 
 ## what it found
 
-- last commit: 2026-07-03 07:02:53 -0700 (158 hours ago)
-- uncommitted changes: 21
+- last commit: 2026-07-16 02:57:22 -0700 (14 hours ago)
+- uncommitted changes: 5
 
 ## the truth
 
-There are 21 uncommitted changes.
+There are 5 uncommitted changes.
 
